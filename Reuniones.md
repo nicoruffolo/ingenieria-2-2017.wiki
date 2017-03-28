@@ -13,4 +13,4 @@
 21/3/2017: Revisión de las preguntas para la segunda entrevista.
 
 
-23/3/2017: Realización de la segunda entrevista.
+23/3/2017: Realización de la segunda entrevista de manera presencial con el cliente.
