@@ -4,7 +4,7 @@ Esta va a ser la wiki del grupo 11 con la finalidad de desarrollar la consigna p
  
 Ruffolo Nicolas Simon
 
-Samsone Emiliano Andres
+Sansone Emiliano Andres
 
 Herrera Federico
 
