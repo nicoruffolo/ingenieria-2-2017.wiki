@@ -14,3 +14,9 @@
 
 
 23/3/2017: Realización de la segunda entrevista de manera presencial con el cliente.
+
+27/3/2017: Preparación de las preguntas de la tercer entrevista.
+
+28/3/2017: Construcción del cuestionario.
+
+30/3/2017: Realización de la tercer entrevista al cliente y realización del cuestionario a los usuarios que utilizan el blog.     
