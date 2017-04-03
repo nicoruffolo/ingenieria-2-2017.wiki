@@ -19,4 +19,8 @@
 
 28/3/2017: Construcción del cuestionario.
 
-30/3/2017: Realización de la tercer entrevista al cliente y realización del cuestionario a los usuarios que utilizan el blog.     
+30/3/2017: Realización de la tercer entrevista al cliente y realización del cuestionario a los usuarios que utilizan el blog.   
+
+2/4/2017: Revisión de las entrevistas y el srs antes de la entrega.  
+
+3/4/2017: Realización de la primer entrega.
