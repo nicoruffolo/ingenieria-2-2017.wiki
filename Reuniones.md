@@ -24,3 +24,7 @@
 2/4/2017: Revisión de las entrevistas y el srs antes de la entrega.  
 
 3/4/2017: Realización de la primer entrega.
+
+6/4/2017: Revision del modelo conceptual. Charla sobre las historias de usuario.
+
+8/4/2017 : Reunión para establecer las historias de usuario.
