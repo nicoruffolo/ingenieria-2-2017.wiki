@@ -28,3 +28,5 @@
 6/4/2017: Revision del modelo conceptual. Charla sobre las historias de usuario.
 
 8/4/2017 : Reunión para establecer las historias de usuario.
+
+15/4/2017: Reunión para desarrollar las historias de usuario.
