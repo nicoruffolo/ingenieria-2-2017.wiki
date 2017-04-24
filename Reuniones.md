@@ -30,3 +30,5 @@
 8/4/2017 : Reunión para establecer las historias de usuario.
 
 15/4/2017: Reunión para desarrollar las historias de usuario.
+20/4/2017 : Revisión de historias de usuario y diagrama entidad relación  con el cliente.
+22/4/2017: Reunión para corregir historias de usuario y diagrama entidad relación. 
