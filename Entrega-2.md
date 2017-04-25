@@ -1,2 +1,2 @@
-# Pila de producto
-  ### ## Disponible en Pivotal Tracker.
+# Pila de producto:
+  Disponible en Pivotal Tracker.
