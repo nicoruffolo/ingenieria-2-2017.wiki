@@ -25,7 +25,7 @@
 
 3/4/2017: Realización de la primer entrega.
 
-6/4/2017: Revision del modelo conceptual. Charla sobre las historias de usuario.
+6/4/2017: Revisión del modelo conceptual. Charla sobre las historias de usuario.
 
 8/4/2017 : Reunión para establecer las historias de usuario.
 
@@ -34,3 +34,7 @@
 20/4/2017 : Revisión de historias de usuario y diagrama entidad relación  con el cliente.
 
 22/4/2017: Reunión para corregir historias de usuario y diagrama entidad relación. 
+
+25/4/2017: Realización de la re entrega 1.
+
+26/4/2017: Realización de la entrega 2.
