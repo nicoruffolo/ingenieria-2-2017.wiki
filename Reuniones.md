@@ -38,3 +38,5 @@
 25/4/2017: Realización de la re entrega 1.
 
 26/4/2017: Realización de la entrega 2.
+
+29/4/2017: Reunión para establecer los riesgos de la entrega 3. 
