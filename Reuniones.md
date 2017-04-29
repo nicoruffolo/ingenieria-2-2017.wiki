@@ -39,4 +39,6 @@
 
 26/4/2017: Realización de la entrega 2.
 
+27/4/2017: Charla para establecer las pautas de la entrega 3.
+
 29/4/2017: Reunión para establecer los riesgos de la entrega 3. 
