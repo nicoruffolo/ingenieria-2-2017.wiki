@@ -42,3 +42,5 @@
 27/4/2017: Charla para establecer las pautas de la entrega 3.
 
 29/4/2017: Reunión para establecer los riesgos de la entrega 3. 
+
+4/5/2017: Reunión con el cliente para discutir los riegos planteados, el plan de adquisición  de recursos y el precio total del proyecto.
