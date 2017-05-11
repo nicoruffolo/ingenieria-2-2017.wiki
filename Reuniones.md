@@ -45,4 +45,4 @@
 
 4/5/2017: Reunión con el cliente para discutir los riegos planteados, el plan de adquisición  de recursos y el precio total del proyecto.
 
-10/5/2017: Realización de la tercer entrega.
+10/5/2017: Realización de la tercer entrega y las modificaciones en el pivotal tracker.
