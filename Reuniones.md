@@ -48,3 +48,7 @@
 10/5/2017: Realización de la tercer entrega y las modificaciones en el pivotal tracker.
 
 11/05/2017: Planificación de las historias de usuario para la primer demo.
+
+18/05/2017: Reunión con el ayudante para establecer las historias de usuarios a implementar en la primer demo.
+
+20/05/2017: Reunión para codificar las historias de usuario y armar la base de datos del sistema
