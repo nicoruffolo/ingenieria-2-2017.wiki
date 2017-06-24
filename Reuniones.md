@@ -66,3 +66,13 @@
 01/06/2017: Día de la primer demo. Anotaciones de las correcciones sobre la funcionalidad de registrarse,listar gauchadas,detallar gauchada,publicar gauchada y comprar crédito.
 
 07/06/2017: Reunión  para planificar las funcionalidades de la segunda demo.
+
+08/06/2017 : Reunión con el cliente para negociar la planificación realizada para la segunda demo
+
+15/06/2017: Reunión con el cliente para mostrar las funcionalidades resueltas hasta el momento.
+
+19/06/2017: Reunión para continuar con el desarrollo de las funcionalidades para la segunda demo.
+
+22/06/2017 : Reunión con el cliente para establecer la segunda pre demo
+
+24/06/2017: Reunión para terminar de desarrollar las funcionalidades de la segunda demo
