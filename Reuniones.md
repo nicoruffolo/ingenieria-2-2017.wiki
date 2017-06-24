@@ -52,3 +52,17 @@
 18/05/2017: Reunión con el ayudante para establecer las historias de usuarios a implementar en la primer demo.
 
 20/05/2017: Reunión para codificar las historias de usuario y armar la base de datos del sistema
+
+23/05/2017: desarrollo de las historias de usuario para la primer demo.
+
+26/05/2017: Reunión con el cliente para la predemo del primer demo.
+
+27/05/2017: Reunión para corregir detalles obtenidos durante la predemo.
+
+30/05/2017: Ultimas correcciones para la primer demo.
+
+31/05/2017: Armado de las pruebas para la primer demo.
+
+01/06/2017: Día de la primer demo. Anotaciones de las correcciones sobre la funcionalidad de registrarse,listar gauchadas,detallar gauchada,publicar gauchada y comprar crédito.
+
+07/06/2017: Reunión  para planificar las funcionalidades de la segunda demo.
