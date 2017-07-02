@@ -73,6 +73,12 @@
 
 19/06/2017: Reunión para continuar con el desarrollo de las funcionalidades para la segunda demo.
 
-22/06/2017 : Reunión con el cliente para establecer la segunda pre demo
+22/06/2017 : Reunión con el cliente para establecer la segunda pre demo.
 
-24/06/2017: Reunión para terminar de desarrollar las funcionalidades de la segunda demo
+24/06/2017: Reunión para terminar de desarrollar las funcionalidades de la segunda demo.
+
+26/06/2017: Reunión para finalizar con los últimos detalles de las funcionalidades a presentar en la segunda demo.
+
+28/06/2017: Armado de las pruebas de aceptación para la segunda demo. 
+
+29/06/2017: Día de la segunda demo. Anotaciones de las correciones de las Historias de Usuario: Ver Listado de gauchadas, Editar Perfil, Registrarse, Responder comentario, Seleccionar Postulante y Calificar Usuario.
