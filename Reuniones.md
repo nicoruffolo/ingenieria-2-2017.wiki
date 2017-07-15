@@ -84,3 +84,7 @@
 29/06/2017: Día de la segunda demo. Anotaciones de las correciones de las Historias de Usuario: Ver Listado de gauchadas, Editar Perfil, Registrarse, Responder comentario, Seleccionar Postulante y Calificar Usuario.
 
 06/07/2017: Charla con el ayudante para aclarar cuestiones importantes para la tercer demo. Planificación de las historias de usuario a desarrollar en la tercer demo.
+
+12/07/2017: Correcciones de las funcionalidades de la segunda demo.
+
+13/07/2017: Charla con el ayudante para aclarar dudas con respecto a las funcionalidades de la tercer demo.
