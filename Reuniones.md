@@ -88,3 +88,5 @@
 12/07/2017: Correcciones de las funcionalidades de la segunda demo.
 
 13/07/2017: Charla con el ayudante para aclarar dudas con respecto a las funcionalidades de la tercer demo.
+
+17/07/2017: Corrección de algunas funcionalidades del sistema.
