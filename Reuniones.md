@@ -90,3 +90,7 @@
 13/07/2017: Charla con el ayudante para aclarar dudas con respecto a las funcionalidades de la tercer demo.
 
 17/07/2017: Corrección de algunas funcionalidades del sistema.
+
+18/07/2017: Reunión de equipo para el desarrollo de las funcionalidades de la tercer demo.
+
+19/07/2017: Continuación con el desarrollo de funcionalidades.  
