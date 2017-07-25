@@ -95,4 +95,8 @@
 
 19/07/2017: Continuación con el desarrollo de funcionalidades.  
 
-21/07/2017: Reunión de equipo para desarollar las funcionalidades de la tercer demo, y subir el código ya finalizado
+21/07/2017: Reunión de equipo para desarrollar las funcionalidades de la tercer demo, y subir el código ya finalizado
+
+23/07/2017: Continuación con el desarrollo de funcionalidades.
+
+24/07/2017: Desarrollo de mas funcionalidades de la tercer demo.
