@@ -100,3 +100,7 @@
 23/07/2017: Continuación con el desarrollo de funcionalidades.
 
 24/07/2017: Desarrollo de mas funcionalidades de la tercer demo.
+
+25/07/2017: Continuación con el desarrollo de funcionalidades.
+
+27/07/2017: Continuación con el desarrollo de funcionalidades.
