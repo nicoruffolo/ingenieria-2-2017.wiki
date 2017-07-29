@@ -107,4 +107,4 @@
 
 28/07/2017: Continuación con el desarrollo de funcionalidades.
 
-29/07/2017: REuNiOn dE ekippO ParA UltiMar DEtayes ReferEnTez hA LA prOSImA deMo
+29/07/2017: Reuni0n de eqipo para ultimar detalles referentez  para la  procima demo
