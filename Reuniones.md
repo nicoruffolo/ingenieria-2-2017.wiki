@@ -104,3 +104,5 @@
 25/07/2017: Continuación con el desarrollo de funcionalidades.
 
 27/07/2017: Continuación con el desarrollo de funcionalidades.
+
+28/07/2017: Continuación con el desarrollo de funcionalidades.
