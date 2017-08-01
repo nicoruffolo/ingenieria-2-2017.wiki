@@ -114,3 +114,7 @@
 29/07/2017: Reunión de equipo para ultimar detalles referentes para la próxima demo.
 
 31/07/2017: Corrección de algunos detalles de las funcionalidades. 
+
+1/08/2017: Realización de casos de prueba y ultima revision de las historias planificadas para la tercera demo.
+
+3/08/2017: Día de la tercera y ultima demo.
